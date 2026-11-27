@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+
+# virtual envs
+.venv/
+venv/
+env/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+.ipynb_checkpoints/
+
+# assignment brief (not mine to publish)
+*.pdf
